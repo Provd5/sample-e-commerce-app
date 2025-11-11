@@ -1,0 +1,4405 @@
+{
+  "arts": [
+    {
+      "id": 1,
+      "title": "Eagle Head, Manchester, Massachusetts (High Tide) (1870)",
+      "artist": "Winslow Homer",
+      "artStyles": ["Realism", "Vintage"],
+      "imageUrls": ["/arts/images/1.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 814,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 24,
+          "height": 16,
+          "price": 9.99
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 32,
+          "height": 21.5,
+          "price": 19.99
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 40,
+          "height": 27,
+          "price": 29.99
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 15
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 15
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The Cotton Pickers (1876)",
+      "artist": "Winslow Homer",
+      "artStyles": ["Realism", "Vintage"],
+      "imageUrls": ["/arts/images/2.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 756,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 25.0,
+          "price": 30.15
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 15.0,
+          "price": 15.22
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 10.0,
+          "price": 8.7
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Yellow Jacket (1879)",
+      "artist": "Winslow Homer",
+      "artStyles": ["Realism", "Vintage"],
+      "imageUrls": ["/arts/images/3.jpg"],
+      "tags": [],
+      "width": 858,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 22.7,
+          "height": 31.7,
+          "price": 19.19
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 34.1,
+          "height": 47.6,
+          "price": 38.71
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 17.0,
+          "height": 23.8,
+          "price": 13.82
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 5
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 15
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The Letter (1816)",
+      "artist": "Martin Dr\u00f6lling",
+      "artStyles": ["Realism"],
+      "imageUrls": ["/arts/images/4.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 929,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 30.7,
+          "price": 28.48
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 18.4,
+          "price": 14.73
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 24.6,
+          "price": 19.14
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The Song of the Lark (1884)",
+      "artist": "Jules Adolphe Breton",
+      "artStyles": ["Realism"],
+      "imageUrls": ["/arts/images/5.jpg"],
+      "tags": [],
+      "width": 926,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 24.5,
+          "height": 31.7,
+          "price": 18.91
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 30.6,
+          "height": 39.7,
+          "price": 29.54
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 18.4,
+          "height": 23.8,
+          "price": 14.42
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 36.8,
+          "height": 47.6,
+          "price": 41.92
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 10
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The Watermelon Boys (1876)",
+      "artist": "Winslow Homer",
+      "artStyles": ["Realism"],
+      "imageUrls": ["/arts/images/6.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 758,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 25.1,
+          "price": 28.75
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 30.1,
+          "price": 41.11
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 20.1,
+          "price": 20.25
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 15.0,
+          "price": 16.14
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 10.0,
+          "price": 8.45
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 15
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Still Life with Flowers and Fruit (1869)",
+      "artist": "Claude Monet",
+      "artStyles": ["Realism"],
+      "imageUrls": ["/arts/images/7.jpg"],
+      "tags": [],
+      "width": 978,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 32.3,
+          "height": 39.7,
+          "price": 28.58
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 38.8,
+          "height": 47.6,
+          "price": 38.84
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 19.4,
+          "height": 23.8,
+          "price": 13.13
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 25.9,
+          "height": 31.7,
+          "price": 19.5
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.9,
+          "height": 15.9,
+          "price": 10.39
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Autumn Treetops (1873)",
+      "artist": "Winslow Homer",
+      "artStyles": ["Realism"],
+      "imageUrls": ["/arts/images/8.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 839,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 11.1,
+          "price": 11.18
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 27.7,
+          "price": 28.86
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 16.6,
+          "price": 15.88
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 10
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 20
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "An October Day (1889)",
+      "artist": "Winslow Homer",
+      "artStyles": ["Realism"],
+      "imageUrls": ["/arts/images/9.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 839,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 27.7,
+          "price": 31.36
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 16.6,
+          "price": 16.59
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 11.1,
+          "price": 10.64
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 33.3,
+          "price": 38.95
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 22.2,
+          "price": 20.97
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 5
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 15
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Berry Pickers (1873)",
+      "artist": "Winslow Homer",
+      "artStyles": ["Realism"],
+      "imageUrls": ["/arts/images/10.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 840,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 27.8,
+          "price": 31.87
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 33.3,
+          "price": 38.65
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 16.7,
+          "price": 15.61
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 22.2,
+          "price": 21.96
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 11.1,
+          "price": 9.16
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 20
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 10
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "The Starry Night (1889)",
+      "artist": "Vincent Van Gogh",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/11.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 962,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 31.8,
+          "price": 29.2
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 25.5,
+          "price": 19.08
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 19.1,
+          "price": 13.68
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Almond blossom (1890)",
+      "artist": "Vincent Van Gogh",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/12.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 943,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 31.2,
+          "price": 28.83
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 37.4,
+          "price": 39.83
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 18.7,
+          "price": 16.15
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 10
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 15
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 15
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Poppy Fields near Argenteuil (1875)",
+      "artist": "Claude Monet",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/13.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 882,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 29.2,
+          "price": 28.79
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 11.7,
+          "price": 8.85
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 15
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Madame Monet and Her Son (1875)",
+      "artist": "Claude Monet",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/14.jpg"],
+      "tags": [],
+      "width": 961,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 38.1,
+          "height": 47.6,
+          "price": 39.03
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 25.4,
+          "height": 31.7,
+          "price": 18.35
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 19.1,
+          "height": 23.8,
+          "price": 15.94
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.7,
+          "height": 15.9,
+          "price": 11.62
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 31.8,
+          "height": 39.7,
+          "price": 30.16
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 15
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 15
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Painting with Green Center (1913)",
+      "artist": "Wassily Kandinsky",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/15.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 1117,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 44.3,
+          "price": 40.32
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 36.9,
+          "price": 30.15
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 14.8,
+          "price": 8.54
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 22.2,
+          "price": 15.46
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 29.6,
+          "price": 18.79
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 15
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Three women in profile (1890-1900)",
+      "artist": "Henry Somm",
+      "artStyles": ["Impressionism", "Modern", "Vintage"],
+      "imageUrls": ["/arts/images/16.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 780,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 31.0,
+          "price": 39.37
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 25.8,
+          "price": 31.53
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 20.6,
+          "price": 19.65
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 10.3,
+          "price": 10.38
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 5
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 10
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "New England Headlands (1899",
+      "artist": "Frederick Childe Hassam",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/17.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 1197,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 39.6,
+          "price": 31.94
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 15.8,
+          "price": 9.61
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 31.7,
+          "price": 18.3
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 47.5,
+          "price": 40.92
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 15
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 5
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 10
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Moss Roses in a Vase (1882)",
+      "artist": "Edouard Manet",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/18.jpg"],
+      "tags": [],
+      "width": 744,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 19.7,
+          "height": 31.7,
+          "price": 19.4
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 9.8,
+          "height": 15.9,
+          "price": 11.27
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 24.6,
+          "height": 39.7,
+          "price": 28.46
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 29.5,
+          "height": 47.6,
+          "price": 39.99
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Seascape (1897)",
+      "artist": "Pierre-Auguste Renoir",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/19.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 946,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 37.5,
+          "price": 40.61
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 25.0,
+          "price": 18.46
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "The Salute, Venice (ca. 1904\u20131907)",
+      "artist": "John Singer Sargent",
+      "artStyles": ["Impressionism"],
+      "imageUrls": ["/arts/images/20.jpg"],
+      "tags": [],
+      "width": 841,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 16.7,
+          "height": 23.8,
+          "price": 16.61
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 33.4,
+          "height": 47.6,
+          "price": 40.29
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 20
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 10
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Despair (1892)",
+      "artist": "Edvard Munch",
+      "artStyles": ["Expressionism"],
+      "imageUrls": ["/arts/images/21.jpg"],
+      "tags": [],
+      "width": 872,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 34.6,
+          "height": 47.6,
+          "price": 41.29
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 11.5,
+          "height": 15.9,
+          "price": 11.85
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 5
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 15
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Winter Landscape in Moonlight (1919)",
+      "artist": "Ernst Ludwig Kirchner",
+      "artStyles": ["Expressionism"],
+      "imageUrls": ["/arts/images/22.jpg"],
+      "tags": [],
+      "width": 1196,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.6,
+          "height": 39.7,
+          "price": 31.06
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.5,
+          "height": 47.6,
+          "price": 41.58
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.8,
+          "height": 15.9,
+          "price": 9.67
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Two cats, blue and yellow (1912)",
+      "artist": "Franz Marc",
+      "artStyles": ["Expressionism", "Modern"],
+      "imageUrls": ["/arts/images/23.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 904,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 23.9,
+          "price": 21.58
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 12.0,
+          "price": 9.85
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 35.9,
+          "price": 39.52
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 29.9,
+          "price": 29.98
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 17.9,
+          "price": 16.18
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Meditation (1918)",
+      "artist": "Alexej von Jawlensky",
+      "artStyles": ["Expressionism", "Abstract", "Modern"],
+      "imageUrls": ["/arts/images/24.jpg"],
+      "tags": [],
+      "width": 910,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 18.1,
+          "height": 23.8,
+          "price": 13.8
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.0,
+          "height": 15.9,
+          "price": 10.35
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 36.1,
+          "height": 47.6,
+          "price": 38.58
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 24.1,
+          "height": 31.7,
+          "price": 21.81
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 30.1,
+          "height": 39.7,
+          "price": 31.74
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Still Life with Lilies (1917)",
+      "artist": "Ernst Ludwig Kirchner",
+      "artStyles": ["Expressionism"],
+      "imageUrls": ["/arts/images/25.jpg"],
+      "tags": [],
+      "width": 1045,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 13.8,
+          "height": 15.9,
+          "price": 8.07
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 34.6,
+          "height": 39.7,
+          "price": 29.82
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 20
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Woman in the Green Blouse (ca. 1912\u20131913)",
+      "artist": "Ernst Ludwig Kirchner",
+      "artStyles": ["Expressionism", "Modern"],
+      "imageUrls": ["/arts/images/26.jpg"],
+      "tags": [],
+      "width": 1047,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 41.6,
+          "height": 47.6,
+          "price": 41.55
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 13.9,
+          "height": 15.9,
+          "price": 9.68
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 27.7,
+          "height": 31.7,
+          "price": 21.49
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 34.6,
+          "height": 39.7,
+          "price": 29.14
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 20.8,
+          "height": 23.8,
+          "price": 15.87
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Little Walter's Toys (1912)",
+      "artist": "August Macke",
+      "artStyles": ["Expressionism"],
+      "imageUrls": ["/arts/images/27.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 969,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 32.0,
+          "price": 29.85
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 38.5,
+          "price": 39.83
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 19.2,
+          "price": 16.02
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "With umbrella (1939)",
+      "artist": "Paul Klee",
+      "artStyles": ["Expressionism", "Cubism", "Modern"],
+      "imageUrls": ["/arts/images/28.jpg"],
+      "tags": [],
+      "width": 676,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 26.8,
+          "height": 47.6,
+          "price": 40.49
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 17.9,
+          "height": 31.7,
+          "price": 19.54
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 13.4,
+          "height": 23.8,
+          "price": 14.47
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 8.9,
+          "height": 15.9,
+          "price": 10.17
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 15
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 15
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Wondrous Story: Battles. The Agonies of Love (1915)",
+      "artist": "Peter Schlemihl",
+      "artStyles": ["Expressionism"],
+      "imageUrls": ["/arts/images/29.jpg"],
+      "tags": [],
+      "width": 786,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 31.2,
+          "height": 47.6,
+          "price": 39.99
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 15.6,
+          "height": 23.8,
+          "price": 13.3
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "People by a Blue Lake (1913)",
+      "artist": "August Macke",
+      "artStyles": ["Expressionism"],
+      "imageUrls": ["/arts/images/30.jpg"],
+      "tags": [],
+      "width": 986,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 32.6,
+          "height": 39.7,
+          "price": 28.87
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 13.0,
+          "height": 15.9,
+          "price": 11.62
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 19.6,
+          "height": 23.8,
+          "price": 16.64
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 20
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Dry cooler garden (1921)",
+      "artist": "Paul Klee",
+      "artStyles": ["Cubism", "Modern"],
+      "imageUrls": ["/arts/images/31.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 968,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 12.8,
+          "price": 10.88
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 25.6,
+          "price": 19.91
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 32.0,
+          "price": 31.28
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Child in Rocker (ca.1916)",
+      "artist": "Henry Lyman Sayen",
+      "artStyles": ["Cubism"],
+      "imageUrls": ["/arts/images/32.jpg"],
+      "tags": [],
+      "width": 847,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 28.0,
+          "height": 39.7,
+          "price": 31.48
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 22.4,
+          "height": 31.7,
+          "price": 20.59
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 16.8,
+          "height": 23.8,
+          "price": 13.49
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 33.6,
+          "height": 47.6,
+          "price": 38.79
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 11.2,
+          "height": 15.9,
+          "price": 8.62
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Piano Mover's Holiday (1919)",
+      "artist": "Charles Demuth",
+      "artStyles": ["Cubism", "Modern"],
+      "imageUrls": ["/arts/images/33.jpg"],
+      "tags": [],
+      "width": 953,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.6,
+          "height": 15.9,
+          "price": 9.19
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 18.9,
+          "height": 23.8,
+          "price": 14.88
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 31.5,
+          "height": 39.7,
+          "price": 31.11
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 25.2,
+          "height": 31.7,
+          "price": 20.13
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 37.8,
+          "height": 47.6,
+          "price": 41.24
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "After Sir Christopher Wren (1920)",
+      "artist": "Charles Demuth",
+      "artStyles": ["Cubism", "Modern"],
+      "imageUrls": ["/arts/images/34.jpg"],
+      "tags": [],
+      "width": 1005,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 33.2,
+          "height": 39.7,
+          "price": 29.88
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 19.9,
+          "height": 23.8,
+          "price": 14.73
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 10
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 5
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Provincetown",
+      "artist": "Marsden Hartley",
+      "artStyles": ["Cubism"],
+      "imageUrls": ["/arts/images/35.jpg"],
+      "tags": [],
+      "width": 998,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 19.8,
+          "height": 23.8,
+          "price": 16.55
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 26.4,
+          "height": 31.7,
+          "price": 20.28
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 13.2,
+          "height": 15.9,
+          "price": 11.96
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 33.0,
+          "height": 39.7,
+          "price": 31.56
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "Mother (pink madonna) (1933)",
+      "artist": "Mikulas Galanda",
+      "artStyles": ["Cubism"],
+      "imageUrls": ["/arts/images/36.jpg"],
+      "tags": [],
+      "width": 978,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.9,
+          "height": 15.9,
+          "price": 10.46
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 25.9,
+          "height": 31.7,
+          "price": 19.42
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 38.8,
+          "height": 47.6,
+          "price": 41.05
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 19.4,
+          "height": 23.8,
+          "price": 13.01
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 15
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Landscape, Bridge, Huntingdon Valley (ca.1915\u20131916)",
+      "artist": "Henry Lyman Sayen",
+      "artStyles": ["Cubism"],
+      "imageUrls": ["/arts/images/37.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 994,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 19.7,
+          "price": 13.68
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 39.4,
+          "price": 41.56
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 32.9,
+          "price": 29.83
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "Still life",
+      "artist": "Juan Gris",
+      "artStyles": ["Cubism"],
+      "imageUrls": ["/arts/images/38.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 871,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 17.3,
+          "price": 14.23
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 34.6,
+          "price": 41.68
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "The Thundershower (ca.1917\u20131918)",
+      "artist": "Henry Lyman Sayen",
+      "artStyles": ["Cubism"],
+      "imageUrls": ["/arts/images/39.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 940,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 24.9,
+          "price": 19.19
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 31.1,
+          "price": 30.6
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 18.7,
+          "price": 15.71
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 12.4,
+          "price": 10.01
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 20
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 15
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 15
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "Senecio (Baldgreis) (1922)",
+      "artist": "Paul Klee",
+      "artStyles": ["Cubism", "Abstract", "Modern", "Surrealism"],
+      "imageUrls": ["/arts/images/40.jpg"],
+      "tags": [],
+      "width": 1105,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 21.9,
+          "height": 23.8,
+          "price": 14.11
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 43.9,
+          "height": 47.6,
+          "price": 39.79
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 20
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 5
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Avebury (1937)",
+      "artist": "Paul Nash",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/41.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 804,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 31.9,
+          "price": 39.64
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 10.6,
+          "price": 11.46
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 26.6,
+          "price": 28.66
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Design for Urne Buriall\u2013Ghosts (1932)",
+      "artist": "Paul Nash",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/42.jpg"],
+      "tags": [],
+      "width": 862,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 11.4,
+          "height": 15.9,
+          "price": 10.42
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 17.1,
+          "height": 23.8,
+          "price": 14.44
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 28.5,
+          "height": 39.7,
+          "price": 29.77
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 20
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 5
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Flamingo (1731\u20131743)",
+      "artist": "Mark Catesby",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/43.jpg"],
+      "tags": [],
+      "width": 845,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 11.2,
+          "height": 15.9,
+          "price": 9.86
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 27.9,
+          "height": 39.7,
+          "price": 31.49
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 15
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 20
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 15
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Untitled (Surreal Abstraction)",
+      "artist": "Benjamin F Berlin",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/44.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 1075,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 14.2,
+          "price": 8.29
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 21.3,
+          "price": 13.12
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 10
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Dyke by the Road (1922)",
+      "artist": "Paul Nash",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/45.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 907,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 12.0,
+          "price": 9.86
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.6,
+          "height": 36.0,
+          "price": 41.2
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 18.0,
+          "price": 15.54
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 24.0,
+          "price": 20.02
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Undergrad student art exhibition (1979)",
+      "artist": "Lanny Sommese",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/46.jpg"],
+      "tags": [],
+      "width": 932,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 30.8,
+          "height": 39.7,
+          "price": 30.86
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 37.0,
+          "height": 47.6,
+          "price": 39.05
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.3,
+          "height": 15.9,
+          "price": 9.54
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 15
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Ad marginem (1930)",
+      "artist": "Paul Klee",
+      "artStyles": ["Surrealism", "Modern"],
+      "imageUrls": ["/arts/images/47.jpg"],
+      "tags": [],
+      "width": 904,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 29.9,
+          "height": 39.7,
+          "price": 28.76
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 35.9,
+          "height": 47.6,
+          "price": 39.06
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.0,
+          "height": 15.9,
+          "price": 11.81
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 23.9,
+          "height": 31.7,
+          "price": 19.92
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 17.9,
+          "height": 23.8,
+          "price": 16.72
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 20
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 5
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 10
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Design for Urne Buriall\u2013Water Hath Proved the Smartest Grave (1932)",
+      "artist": "Paul Nash",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/48.jpg"],
+      "tags": [],
+      "width": 972,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 19.3,
+          "height": 23.8,
+          "price": 15.17
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 32.1,
+          "height": 39.7,
+          "price": 31.5
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 38.6,
+          "height": 47.6,
+          "price": 39.29
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.9,
+          "height": 15.9,
+          "price": 11.72
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Trees in Bird Garden, Iver Heath (1913)",
+      "artist": "Paul Nash",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/49.jpg"],
+      "tags": [],
+      "width": 901,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 17.9,
+          "height": 23.8,
+          "price": 14.18
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 35.8,
+          "height": 47.6,
+          "price": 38.88
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 29.8,
+          "height": 39.7,
+          "price": 28.67
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 11.9,
+          "height": 15.9,
+          "price": 11.04
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 20
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Blossoming (1934)",
+      "artist": "Paul Klee",
+      "artStyles": ["Surrealism"],
+      "imageUrls": ["/arts/images/50.jpg"],
+      "tags": [],
+      "width": 847,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 22.4,
+          "height": 31.7,
+          "price": 21.65
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 16.8,
+          "height": 23.8,
+          "price": 13.02
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 28.0,
+          "height": 39.7,
+          "price": 31.59
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 33.6,
+          "height": 47.6,
+          "price": 39.55
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 20
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Compositie met ovaal en rechthoeken (in or before 2009)",
+      "artist": "anonymous",
+      "artStyles": ["Abstract"],
+      "imageUrls": ["/arts/images/51.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 933,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.7,
+          "height": 24.7,
+          "price": 19.94
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 12.3,
+          "price": 11.91
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 10
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Abstract shapes",
+      "artist": "Hannes Maria Flach",
+      "artStyles": ["Abstract"],
+      "imageUrls": ["/arts/images/52.jpg"],
+      "tags": [],
+      "width": 824,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 10.9,
+          "height": 15.9,
+          "price": 8.53
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 27.3,
+          "height": 39.7,
+          "price": 30.48
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 15
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 10
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 20
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Composition (1921)",
+      "artist": "Piet Mondrian",
+      "artStyles": ["Abstract", "Modern", "Cubism"],
+      "imageUrls": [
+        "/arts/images/53.jpg",
+        "/arts/images/53a.jpg",
+        "/arts/images/53b.jpg"
+      ],
+      "tags": [],
+      "width": 1196,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 31.6,
+          "height": 31.7,
+          "price": 20.01
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 47.5,
+          "height": 47.6,
+          "price": 38.31
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.6,
+          "height": 39.7,
+          "price": 30.21
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.8,
+          "height": 15.9,
+          "price": 9.77
+        }
+      ],
+      "frames": [
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 5
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Mountains (right from the triptych Three Evening Scenes) (19th century)",
+      "artist": "Suzuki Kiitsu",
+      "artStyles": ["Abstract"],
+      "imageUrls": ["/arts/images/54.jpg"],
+      "tags": [],
+      "width": 1035,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 27.4,
+          "height": 31.7,
+          "price": 19.7
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 20.5,
+          "height": 23.8,
+          "price": 16.8
+        },
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 41.1,
+          "height": 47.6,
+          "price": 38.51
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 34.2,
+          "height": 39.7,
+          "price": 31.68
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Aquarell (1866\u20131944)",
+      "artist": "Wassily Kandinsky",
+      "artStyles": ["Abstract"],
+      "imageUrls": ["/arts/images/55.jpg"],
+      "tags": [],
+      "width": 868,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 11.5,
+          "height": 15.9,
+          "price": 8.45
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 17.2,
+          "height": 23.8,
+          "price": 15.3
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 5
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 15
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 15
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "The Kiss (1898)",
+      "artist": "Peter Behrens",
+      "artStyles": ["Abstract"],
+      "imageUrls": ["/arts/images/56.jpg"],
+      "tags": [],
+      "width": 949,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "s",
+          "label": "s",
+          "width": 18.8,
+          "height": 23.8,
+          "price": 16.13
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 12.6,
+          "height": 15.9,
+          "price": 10.91
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 31.4,
+          "height": 39.7,
+          "price": 31.03
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 3
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 15
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Sand dunes in Southern California",
+      "artist": "anonymous",
+      "artStyles": ["Abstract"],
+      "imageUrls": ["/arts/images/57.jpg"],
+      "tags": [],
+      "width": 1200,
+      "height": 1054,
+      "sizes": [
+        {
+          "name": "l",
+          "label": "l",
+          "width": 39.7,
+          "height": 34.9,
+          "price": 31.59
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 15.9,
+          "height": 13.9,
+          "price": 10.42
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 23.8,
+          "height": 20.9,
+          "price": 16.71
+        }
+      ],
+      "frames": [
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Near Chama No. 2, New Mexico (1970)",
+      "artist": "Herman Maril",
+      "artStyles": ["Abstract"],
+      "imageUrls": ["/arts/images/58.jpg"],
+      "tags": [],
+      "width": 798,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 31.7,
+          "height": 47.6,
+          "price": 38.74
+        },
+        {
+          "name": "l",
+          "label": "l",
+          "width": 26.4,
+          "height": 39.7,
+          "price": 28.19
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 15.8,
+          "height": 23.8,
+          "price": 15.28
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 21.1,
+          "height": 31.7,
+          "price": 21.51
+        }
+      ],
+      "frames": [
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 20
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "white",
+          "label": "White",
+          "price": 5
+        },
+        {
+          "name": "black",
+          "label": "Black",
+          "price": 15
+        },
+        {
+          "name": "graphite",
+          "label": "Graphite",
+          "price": 10
+        }
+      ],
+      "styles": [
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "With the Compliments of the Season (Design no. 3)",
+      "artist": "Henry Lyman Sayen",
+      "artStyles": ["Abstract", "Cubism"],
+      "imageUrls": ["/arts/images/59.jpg"],
+      "tags": [],
+      "width": 974,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "xl",
+          "label": "xl",
+          "width": 38.7,
+          "height": 47.6,
+          "price": 39.53
+        },
+        {
+          "name": "m",
+          "label": "m",
+          "width": 25.8,
+          "height": 31.7,
+          "price": 18.1
+        },
+        {
+          "name": "s",
+          "label": "s",
+          "width": 19.3,
+          "height": 23.8,
+          "price": 14.07
+        }
+      ],
+      "frames": [
+        {
+          "name": "white",
+          "label": "White",
+          "price": 10
+        },
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        }
+      ],
+      "styles": [
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Tulip",
+      "artist": "Philipp Otto Runge",
+      "artStyles": ["Abstract"],
+      "imageUrls": ["/arts/images/60.jpg"],
+      "tags": [],
+      "width": 811,
+      "height": 1200,
+      "sizes": [
+        {
+          "name": "m",
+          "label": "m",
+          "width": 21.5,
+          "height": 31.7,
+          "price": 20.19
+        },
+        {
+          "name": "xs",
+          "label": "xs",
+          "width": 10.7,
+          "height": 15.9,
+          "price": 11.53
+        }
+      ],
+      "frames": [
+        {
+          "name": "none",
+          "label": "None",
+          "price": 0
+        },
+        {
+          "name": "neutral",
+          "label": "Neutral",
+          "price": 15
+        }
+      ],
+      "styles": [
+        {
+          "name": "gloss",
+          "label": "Gloss",
+          "price": 5
+        },
+        {
+          "name": "matte",
+          "label": "Matte",
+          "price": 0
+        },
+        {
+          "name": "texture",
+          "label": "Texture",
+          "price": 5
+        }
+      ]
+    }
+  ],
+  "artists": [
+    {
+      "slug": "winslow-homer",
+      "label": "Winslow Homer",
+      "description": "Winslow Homer (1836–1910) was an American Realist painter best known for his marine subjects and depictions of everyday rural life. His masterful use of watercolor and oil captured the rugged beauty and solitude of nature.",
+      "imageUrl": "/artists/winslow-homer.jpeg"
+    },
+    {
+      "slug": "martin-drolling",
+      "label": "Martin Drölling",
+      "description": "Martin Drölling (1752–1817) was a French painter known for intimate domestic interiors and detailed genre scenes, often portraying family life with warm, natural light and refined realism.",
+      "imageUrl": "/artists/martin-drolling.jpg"
+    },
+    {
+      "slug": "jules-adolphe-breton",
+      "label": "Jules Adolphe Breton",
+      "description": "Jules Adolphe Breton (1827–1906) was a French Realist painter celebrated for his dignified portrayals of rural peasant women and idyllic harvest scenes infused with poetic light.",
+      "imageUrl": "/artists/jules-adolphe-breton.jpg"
+    },
+    {
+      "slug": "claude-monet",
+      "label": "Claude Monet",
+      "description": "Claude Monet (1840–1926) was a founder of French Impressionism, renowned for his studies of light and color through landscapes and garden scenes such as his famous Water Lilies series.",
+      "imageUrl": "/artists/claude-monet.jpg"
+    },
+    {
+      "slug": "vincent-van-gogh",
+      "label": "Vincent Van Gogh",
+      "description": "Vincent van Gogh (1853–1890) was a Dutch Post-Impressionist painter whose expressive color, bold brushwork, and emotional depth profoundly influenced modern art.",
+      "imageUrl": "/artists/vincent-van-gogh.jpg"
+    },
+    {
+      "slug": "wassily-kandinsky",
+      "label": "Wassily Kandinsky",
+      "description": "Wassily Kandinsky (1866–1944) was a Russian painter and theorist regarded as a pioneer of abstract art. His works combined music-like rhythm with vivid color harmonies.",
+      "imageUrl": "/artists/wassily-kandinsky.jpeg"
+    },
+    {
+      "slug": "henry-somm",
+      "label": "Henry Somm",
+      "description": "Henry Somm (1844–1907) was a French Impressionist and caricaturist whose art captured Parisian society with elegance, humor, and light pastel tones.",
+      "imageUrl": "/artists/henry-somm.jpg"
+    },
+    {
+      "slug": "frederick-childe-hassam",
+      "label": "Frederick Childe Hassam",
+      "description": "Childe Hassam (1859–1935) was an American Impressionist painter celebrated for his cityscapes and flag-filled streets of New York, conveying light and modern urban life.",
+      "imageUrl": "/artists/frederick-childe-hassam.jpg"
+    },
+    {
+      "slug": "edouard-manet",
+      "label": "Edouard Manet",
+      "description": "Édouard Manet (1832–1883) was a pivotal French modernist who bridged Realism and Impressionism, known for bold compositions like Olympia and Luncheon on the Grass.",
+      "imageUrl": "/artists/edouard-manet.jpg"
+    },
+    {
+      "slug": "pierre-auguste-renoir",
+      "label": "Pierre-Auguste Renoir",
+      "description": "Pierre-Auguste Renoir (1841–1919) was a French Impressionist painter known for his radiant portraits, leisure scenes, and sensual depictions of the human figure.",
+      "imageUrl": "/artists/pierre-auguste-renoir.jpg"
+    },
+    {
+      "slug": "john-singer-sargent",
+      "label": "John Singer Sargent",
+      "description": "John Singer Sargent (1856–1925) was an American expatriate painter famous for his elegant portraits and virtuosic brushwork that captured the essence of his sitters.",
+      "imageUrl": "/artists/john-singer-sargent.jpg"
+    },
+    {
+      "slug": "edvard-munch",
+      "label": "Edvard Munch",
+      "description": "Edvard Munch (1863–1944) was a Norwegian Expressionist painter best known for The Scream. His emotionally charged style explored anxiety, love, and death.",
+      "imageUrl": "/artists/edvard-munch.jpg"
+    },
+    {
+      "slug": "ernst-ludwig-kirchner",
+      "label": "Ernst Ludwig Kirchner",
+      "description": "Ernst Ludwig Kirchner (1880–1938) was a German Expressionist painter and co-founder of Die Brücke, known for angular forms and vivid colors expressing psychological tension.",
+      "imageUrl": "/artists/ernst-ludwig-kirchner.jpg"
+    },
+    {
+      "slug": "franz-marc",
+      "label": "Franz Marc",
+      "description": "Franz Marc (1880–1916) was a German Expressionist artist and member of Der Blaue Reiter, celebrated for his colorful, symbolic depictions of animals representing spiritual purity.",
+      "imageUrl": "/artists/franz-marc.jpg"
+    },
+    {
+      "slug": "alexej-von-jawlensky",
+      "label": "Alexej von Jawlensky",
+      "description": "Alexej von Jawlensky (1864–1941) was a Russian-born Expressionist painter associated with Der Blaue Reiter, known for his stylized, spiritual portraits and use of vibrant color.",
+      "imageUrl": "/artists/alexej-von-jawlensky.jpeg"
+    },
+    {
+      "slug": "august-macke",
+      "label": "August Macke",
+      "description": "August Macke (1887–1914) was a German Expressionist painter whose luminous, harmonious compositions captured modern life with rhythmic color and form.",
+      "imageUrl": "/artists/august-macke.jpg"
+    },
+    {
+      "slug": "paul-klee",
+      "label": "Paul Klee",
+      "description": "Paul Klee (1879–1940) was a Swiss-German artist whose imaginative, abstract works blended color theory, symbolism, and playful geometric forms. A Bauhaus teacher and pioneer of modernism.",
+      "imageUrl": "/artists/paul-klee.jpg"
+    },
+    {
+      "slug": "peter-schlemihl",
+      "label": "Peter Schlemihl",
+      "description": "Peter Schlemihl is a pseudonymous or lesser-known artist likely inspired by Adelbert von Chamisso’s story. His works echo Expressionist themes of identity and struggle.",
+      "imageUrl": "/artists/peter-schlemihl.png"
+    },
+    {
+      "slug": "henry-lyman-sayen",
+      "label": "Henry Lyman Sayen",
+      "description": "Henry Lyman Sayen (1875–1918) was an American painter and inventor associated with early Cubism, known for his experimental compositions and vivid color abstraction.",
+      "imageUrl": "/artists/henry-lyman-sayen.jpg"
+    },
+    {
+      "slug": "charles-demuth",
+      "label": "Charles Demuth",
+      "description": "Charles Demuth (1883–1935) was an American modernist and Precisionist painter recognized for his architectural compositions and the iconic painting I Saw the Figure 5 in Gold.",
+      "imageUrl": "/artists/charles-demuth.jpg"
+    },
+    {
+      "slug": "marsden-hartley",
+      "label": "Marsden Hartley",
+      "description": "Marsden Hartley (1877–1943) was an American modernist whose work fused Expressionism and abstraction, often exploring spirituality and the rugged landscapes of Maine.",
+      "imageUrl": "/artists/marsden-hartley.jpg"
+    },
+    {
+      "slug": "mikulas-galanda",
+      "label": "Mikulas Galanda",
+      "description": "Mikuláš Galanda (1895–1938) was a Slovak modernist painter and illustrator, a key figure in Slovak avant-garde art, blending Cubism and folk motifs.",
+      "imageUrl": "/artists/mikulas-galanda.jpg"
+    },
+    {
+      "slug": "juan-gris",
+      "label": "Juan Gris",
+      "description": "Juan Gris (1887–1927) was a Spanish Cubist painter known for his precise, geometric compositions and refined use of color in still lifes and portraits.",
+      "imageUrl": "/artists/juan-gris.jpg"
+    },
+    {
+      "slug": "paul-nash",
+      "label": "Paul Nash",
+      "description": "Paul Nash (1889–1946) was a British surrealist and war artist whose poetic landscapes and symbolic compositions reflected the trauma and transformation of the 20th century.",
+      "imageUrl": "/artists/paul-nash.jpg"
+    },
+    {
+      "slug": "mark-catesby",
+      "label": "Mark Catesby",
+      "description": "Mark Catesby (1683–1749) was an English naturalist and illustrator, best known for his pioneering work The Natural History of Carolina, Florida and the Bahama Islands."
+    },
+    {
+      "slug": "benjamin-f-berlin",
+      "label": "Benjamin F Berlin",
+      "description": "Benjamin F. Berlin was an early 20th-century American artist associated with surreal abstraction and modernist experimentation in color and composition."
+    },
+    {
+      "slug": "lanny-sommese",
+      "label": "Lanny Sommese",
+      "description": "Lanny Sommese (born 1943) is an American graphic designer and poster artist recognized for his witty, conceptual visual language and bold use of color and symbolism."
+    },
+    {
+      "slug": "hannes-maria-flach",
+      "label": "Hannes Maria Flach",
+      "description": "Hannes Maria Flach (1900–1941) was a German photographer and graphic artist of the Bauhaus era, known for abstract compositions and experimental use of form.",
+      "imageUrl": "/artists/hannes-maria-flach.png"
+    },
+    {
+      "slug": "piet-mondrian",
+      "label": "Piet Mondrian",
+      "description": "Piet Mondrian (1872–1944) was a Dutch painter and key figure in abstract art. His grid-based compositions of primary colors embodied his philosophy of pure abstraction, or 'Neoplasticism'.",
+      "imageUrl": "/artists/piet-mondrian.jpg"
+    },
+    {
+      "slug": "suzuki-kiitsu",
+      "label": "Suzuki Kiitsu",
+      "description": "Suzuki Kiitsu (1796–1858) was a Japanese painter of the Rinpa school, renowned for decorative screens and natural subjects rendered with elegant color harmony."
+    },
+    {
+      "slug": "peter-behrens",
+      "label": "Peter Behrens",
+      "description": "Peter Behrens (1868–1940) was a German architect and designer often regarded as the first industrial designer, influencing modern architecture and visual identity systems.",
+      "imageUrl": "/artists/peter-behrens.jpg"
+    },
+    {
+      "slug": "herman-maril",
+      "label": "Herman Maril",
+      "description": "Herman Maril (1908–1986) was an American modernist painter known for simplifying everyday scenes into bold shapes and serene, contemplative compositions."
+    },
+    {
+      "slug": "philipp-otto-runge",
+      "label": "Philipp Otto Runge",
+      "description": "Philipp Otto Runge (1777–1810) was a German Romantic painter and color theorist, remembered for his symbolic and spiritual compositions exploring human harmony with nature.",
+      "imageUrl": "/artists/philipp-otto-runge.jpg"
+    },
+    {
+      "slug": "anonymous",
+      "label": "Anonymous",
+      "description": "Anonymous artists represent works whose creators remain unknown, yet their pieces continue to convey cultural, emotional, or stylistic value through history."
+    }
+  ],
+  "artStyles": [
+    {
+      "slug": "realism",
+      "label": "Realism",
+      "description": "Realism emerged in the mid-19th century as an artistic movement dedicated to portraying everyday life with truthful accuracy. Artists avoided romanticized ideals, focusing instead on ordinary people, rural labor, and social reality.",
+      "imageUrl": "/artStyles/realism.jpg"
+    },
+    {
+      "slug": "impressionism",
+      "label": "Impressionism",
+      "description": "Impressionism developed in France in the 1870s and emphasized capturing fleeting moments of light and atmosphere. Painters like Monet and Renoir used visible brushstrokes and bright color to depict modern life outdoors.",
+      "imageUrl": "/artStyles/impressionism.jpg"
+    },
+    {
+      "slug": "expressionism",
+      "label": "Expressionism",
+      "description": "Expressionism, originating in early 20th-century Germany, focused on representing inner emotion and psychological experience rather than external reality. Bold colors, distorted forms, and intense energy defined the style.",
+      "imageUrl": "/artStyles/expressionism.jpg"
+    },
+    {
+      "slug": "cubism",
+      "label": "Cubism",
+      "description": "Cubism, pioneered by Pablo Picasso and Georges Braque, deconstructed objects into geometric forms and multiple perspectives. It revolutionized modern art by emphasizing structure and abstraction over natural representation.",
+      "imageUrl": "/artStyles/cubism.jpg"
+    },
+    {
+      "slug": "surrealism",
+      "label": "Surrealism",
+      "description": "Surrealism, founded in the 1920s, explored dreams, subconscious imagery, and irrational juxtapositions. Artists like Dalí and Magritte used realism to depict fantastical scenes drawn from the mind’s hidden depths.",
+      "imageUrl": "/artStyles/surrealism.jpg"
+    },
+    {
+      "slug": "abstract",
+      "label": "Abstract",
+      "description": "Abstract art breaks away from recognizable subjects, emphasizing shape, color, and line to convey emotion or conceptual meaning. Emerging in the early 20th century, it opened the door to boundless visual experimentation.",
+      "imageUrl": "/artStyles/abstract.jpg"
+    },
+    {
+      "slug": "modern",
+      "label": "Modern",
+      "description": "Modern art broadly refers to works created between the late 19th and mid-20th centuries that broke with traditional techniques. It celebrated innovation, individual expression, and a departure from academic conventions.",
+      "imageUrl": "/artStyles/modern.jpg"
+    },
+    {
+      "slug": "vintage",
+      "label": "Vintage",
+      "description": "Vintage art evokes styles and aesthetics from past eras, often emphasizing nostalgia, classic design, and craftsmanship. It blends historical sensibilities with timeless charm, appealing to lovers of retro elegance.",
+      "imageUrl": "/artStyles/vintage.jpg"
+    }
+  ],
+  "discounts": [
+    {
+      "id": 1,
+      "label": "Save 10% Instantly with Code SAVE10",
+      "type": "percent",
+      "value": 10,
+      "appliesTo": "coupon",
+      "appliesValue": "SAVE10",
+      "active": true
+    },
+    {
+      "id": 2,
+      "label": "5% Off All Winslow Homer Masterpieces",
+      "type": "percent",
+      "value": 5,
+      "appliesTo": "artist",
+      "appliesValue": "winslow-homer",
+      "active": true
+    },
+    {
+      "id": 3,
+      "label": "5% Off Timeless Vintage Artworks",
+      "type": "percent",
+      "value": 5,
+      "appliesTo": "artStyle",
+      "appliesValue": "vintage",
+      "active": true
+    },
+    {
+      "id": 4,
+      "label": "$1.99 Off ‘Still Life with Flowers and Fruit’",
+      "type": "fixed",
+      "value": 1.99,
+      "appliesTo": "art",
+      "appliesValue": 7,
+      "active": true
+    },
+    {
+      "id": 5,
+      "label": "Spend $100, Save $30 Instantly",
+      "type": "fixed",
+      "value": 30,
+      "appliesTo": "cart",
+      "appliesValue": 100,
+      "active": true
+    }
+  ],
+  "shippings": [
+    {
+      "code": "us",
+      "label": "United States",
+      "price": 9.99,
+      "estimatedDays": [3, 5],
+      "active": true
+    },
+    {
+      "code": "ca",
+      "label": "Canada",
+      "price": 14.99,
+      "estimatedDays": [5, 8],
+      "active": false
+    },
+    {
+      "code": "eu",
+      "label": "European Union",
+      "price": 19.99,
+      "estimatedDays": [5, 10],
+      "active": true
+    },
+    {
+      "code": "uk",
+      "label": "United Kingdom",
+      "price": 16.99,
+      "estimatedDays": [4, 8],
+      "active": true
+    },
+    {
+      "code": "worldwide",
+      "label": "International Shipping",
+      "price": 29.99,
+      "estimatedDays": [10, 20],
+      "active": true
+    }
+  ]
+}
